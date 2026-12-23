@@ -30,7 +30,7 @@ Deneme sınavı sonuç Excel'lerini **okullar, şubeler ve dersler arasında kar
 Python 3.10 veya üzeri gerekir.
 
 ```bash
-git clone <(https://focalan.github.io/sinav-analiz-paneli/)>
+git clone <https://focalan.github.io/sinav-analiz-paneli/)>
 cd sinav-analiz-paneli
 ```
 
