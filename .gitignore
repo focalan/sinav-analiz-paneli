@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Gerçek sınav verileri ve üretilen çıktılar (KİŞİSEL VERİ içerir, depoya GİRMEMELİ)
+sinavlar/*
+!sinavlar/.gitkeep
+ciktilar/
+
+# Diğer
+*.log
+.DS_Store
+Thumbs.db
+
+# Yerel ayarlar (ayarlar.ornek.json örnek dosyadır)
+ayarlar.json
